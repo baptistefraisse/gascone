@@ -63,13 +63,13 @@ All the parameters the user would like to change are in ***env.py*** :
 
 [4] J.-M. Laborie et al. Phys. Rev. C **98**, 054604 (2018).
 
-[5] Joint Evaluated Fission and Fusion Project. (2025). JEFF-4.0 Evaluated Data. OECD NEA.
+[5] JEFF-4.0 Evaluated Data, OECD NEA (2025)
 
 [6] P. Talou et al. Comp. Phys. Comm. **269**, 108087 (2021).
 
 [7] K.-H. Schmidt and B. Jurado et al. Nucl. Data Sheets **131**, 107–221 (2016).
 
-[8] Article to come.
+[8] B. Fraisse, _et al._, Phys. Rev. C **114**, 054613 (2026).
 
 ## **Contact**
 
